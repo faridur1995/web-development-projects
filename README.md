@@ -30,6 +30,7 @@ Web development projects covering corporate sites, e-commerce, SaaS, real estate
 | 15 | [School Management System](projects/15-school-management-system.md) |
 | 16 | [Land Listing Marketplace](projects/16-land-listing-marketplace.md) |
 | 17 | [AI Chatbot for Small Business](projects/17-ai-chatbot-for-small-business.md) |
+| 18 | [Course Platform](projects/18-course-platform.md) |
 
 Each page explains the problem, the approach, the tools and the outputs, with visuals where available.
 
